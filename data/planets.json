@@ -1,0 +1,7 @@
+[
+  {"id":"terra","name":"Terra Prime","tech":5,"x":2,"y":3,"description":"A wealthy core world with strong demand for high-tech goods."},
+  {"id":"vulcan","name":"Vulcan Outpost","tech":3,"x":7,"y":2,"description":"Industrial colony specializing in ore refining."},
+  {"id":"drift","name":"Drift Haven","tech":2,"x":1,"y":8,"description":"Remote trade station where essentials are expensive."},
+  {"id":"zephyr","name":"Zephyr Ring","tech":4,"x":8,"y":7,"description":"Orbital habitat known for medicine and robotics."},
+  {"id":"cinder","name":"Cinder Belt","tech":1,"x":5,"y":9,"description":"Mining frontier full of risk and cheap minerals."}
+]

@@ -1,0 +1,10 @@
+{
+  "turn": 1,
+  "cash": 1200,
+  "fuel": 12,
+  "maxFuel": 12,
+  "fuelPrice": 8,
+  "cargoCapacity": 20,
+  "location": "terra",
+  "cargo": {}
+}
