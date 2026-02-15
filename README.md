@@ -1,29 +1,26 @@
 # Space Trader (PHP + Vanilla JS)
 
-A browser game inspired by classic Space Trader gameplay:
+Web-based Space Trader style game (no React) with JSON-backed data.
 
-- Travel between planets
-- Buy and sell cargo
-- Manage fuel, cargo space, and cash
-- Persistent save file backed by JSON
+## Features
 
-## Stack
+- 100 planets/stations in a galaxy map
+- Clickable graphical map that only allows in-range jumps
+- Buy/sell commodity market economy
+- Ship upgrades: weapons and shields
+- Graphical combat encounters vs Pirates, Traders, and Military
+- JSON persistence (`data/savegame.json`)
 
-- PHP 8+ for API and game rules
-- Vanilla JavaScript for UI logic
-- JSON files as a lightweight data store
+## Tech
 
-## Run locally
+- PHP 8+ API/game rules
+- Vanilla JavaScript UI + Canvas rendering
+- JSON files as the data store
+
+## Run
 
 ```bash
 php -S 0.0.0.0:8000
 ```
 
-Open: http://localhost:8000
-
-## Data files
-
-- `data/planets.json` – world map/planet metadata
-- `data/goods.json` – trade goods and price model inputs
-- `data/default_state.json` – new game template
-- `data/savegame.json` – current save (generated at runtime)
+Open: <http://localhost:8000>
